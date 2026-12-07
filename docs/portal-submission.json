@@ -1,0 +1,76 @@
+{
+  "contribution_type": 52,
+  "portal": "https://portal.genlayer.foundation/submit-contribution/",
+  "ready_to_paste": {
+    "project_name": "DeprecateSignal",
+    "main_tag": "Intelligent Contracts",
+    "main_tag_note": "Best available topical label. Confirm the Portal dropdown before submitting; do not invent a missing option.",
+    "intro": "A Studionet contract: validators fetch an official changelog and settle a deprecation claim by consensus. The stored verdict is that result, not a keyword list.",
+    "description": "DeprecateSignal settles deprecation or removal claims against official changelogs on GenLayer.\n\nA case freezes a claim and an https changelog/whatsnew page. Validators render that page, decide, and agree through gl.eq_principle.prompt_comparative. The contract stores only the agreed SUPPORTED, CONTRADICTED, or UNCLEAR verdict. It does not map claim wording or URLs to an outcome.\n\nStudionet 61999 contract 0x6c325F1eAfF32e3f4f47A25866d4330427177D96. Deploy 0xe0102a5e9d29e678b7c8f7389aed922844d18da38ed638b17aad8ab23584b70a: FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nLive read-back: ds-1 SETTLED SUPPORTED (0x410870dc03603173f71c8a383d52bf70b0029ed6babcf8bea1065026b22760b2). ds-2 SETTLED CONTRADICTED (0x0dbedea95ca49ac99a2d6e2b36c2281e094b3a7d8be7864449483ac89e7de921). Both writes FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nNot a migration guide. Repo ytao7420-cmyk/deprecate-signal.",
+    "website": "https://explorer-studio.genlayer.com/address/0x6c325F1eAfF32e3f4f47A25866d4330427177D96",
+    "github_repository": "https://github.com/ytao7420-cmyk/deprecate-signal",
+    "how_to_steps": "1. Open https://explorer-studio.genlayer.com/address/0x6c325F1eAfF32e3f4f47A25866d4330427177D96 and confirm chain 61999.\n2. Confirm deploy 0xe0102a5e9d29e678b7c8f7389aed922844d18da38ed638b17aad8ab23584b70a is FINALIZED / MAJORITY_AGREE.\n3. Confirm consensus writes 0x410870dc03603173f71c8a383d52bf70b0029ed6babcf8bea1065026b22760b2 (SUPPORTED) and 0x0dbedea95ca49ac99a2d6e2b36c2281e094b3a7d8be7864449483ac89e7de921 (CONTRADICTED) are FINALIZED / MAJORITY_AGREE.\n4. Open https://github.com/ytao7420-cmyk/deprecate-signal and read contracts/deprecate_signal.py: adjudicate uses web.render, exec_prompt, and prompt_comparative; the stored verdict comes from that agreed JSON.\n5. Reproduce tests: python3 -m unittest discover -s tests -p 'test_*.py' -v.",
+    "expected_verification_results": "get_case shows both cases SETTLED with opposite consensus verdicts from Studionet read-back. Both adjudicate transactions are FINALIZED with MAJORITY_AGREE and leader SUCCESS. The contract source has no deprecation keyword matrix.",
+    "contract_explorer": "https://explorer-studio.genlayer.com/address/0x6c325F1eAfF32e3f4f47A25866d4330427177D96"
+  },
+  "character_counts": {
+    "intro": {
+      "chars": 160,
+      "limit": 180,
+      "remaining": 20,
+      "within_limit": true
+    },
+    "description": {
+      "chars": 891,
+      "limit": 1000,
+      "remaining": 109,
+      "within_limit": true
+    },
+    "expected_verification_results": {
+      "chars": 230,
+      "limit": 500,
+      "remaining": 270,
+      "within_limit": true
+    }
+  },
+  "evidence": [
+    {
+      "kind": "GitHub Repository",
+      "url": "https://github.com/ytao7420-cmyk/deprecate-signal"
+    },
+    {
+      "kind": "Contract explorer",
+      "url": "https://explorer-studio.genlayer.com/address/0x6c325F1eAfF32e3f4f47A25866d4330427177D96"
+    }
+  ],
+  "onchain": {
+    "address": "0x6c325F1eAfF32e3f4f47A25866d4330427177D96",
+    "deployTx": "0xe0102a5e9d29e678b7c8f7389aed922844d18da38ed638b17aad8ab23584b70a",
+    "cases": [
+      {
+        "id": "ds-1",
+        "openTx": "0x790efb78cb12c7b37cdb8c09a401553f4b77b2cdb6c1219b87125d8a2e9cbd6c",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0x410870dc03603173f71c8a383d52bf70b0029ed6babcf8bea1065026b22760b2",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "status": "SETTLED",
+        "verdict": "SUPPORTED",
+        "rationale": "The official changelog for Python 3.13 includes a dedicated section for \"Removed Modules And APIs\" and details the removal of several legacy standard library modules and APIs following their prior deprecation."
+      },
+      {
+        "id": "ds-2",
+        "openTx": "0xe6ab5cfe5c5bc29b051abdf45e54c0c672852ade9df963ac08e36bfec1855881",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0x0dbedea95ca49ac99a2d6e2b36c2281e094b3a7d8be7864449483ac89e7de921",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "status": "SETTLED",
+        "verdict": "CONTRADICTED",
+        "rationale": "The fetched changelog for Python 3.13 outlines major features, additions, optimizations, and removals, but makes no mention of restoring the Python 2 print statement as the default print syntax."
+      }
+    ]
+  },
+  "warnings": [
+    "Do not modify or resubmit Witnessboard, ReleaseProof, or git-escrow-court.",
+    "Confirm the GitHub repository is public on master/main before submitting."
+  ]
+}
