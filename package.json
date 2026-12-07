@@ -1,0 +1,10 @@
+{
+  "name": "deprecate-signal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GenLayer Studionet contract that settles deprecation claims against changelogs by consensus.",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -p 'test_*.py' -v",
+    "test:contract": "python3 -m unittest discover -s tests -p 'test_*.py' -v"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "project": "DeprecateSignal",
+  "network": "studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "explorer": "https://explorer-studio.genlayer.com",
+  "contractAddress": "0x6c325F1eAfF32e3f4f47A25866d4330427177D96",
+  "deploymentTx": "0xe0102a5e9d29e678b7c8f7389aed922844d18da38ed638b17aad8ab23584b70a",
+  "deploymentStatus": {
+    "statusName": "FINALIZED",
+    "result_name": "MAJORITY_AGREE",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "leader_execution_result": "SUCCESS"
+  },
+  "deployer": "0xcd1DabF73cC80EDeE8BA664c34A5d636b6e407f9",
+  "contractSourceSha256": "e4e07a1222c8f4a088b278134c74ce1d996fa89682aa76468b5f4430eafbc25e",
+  "verifiedAt": "2026-12-07 14:36:53 (Asia/Shanghai, UTC+8)",
+  "urlField": "changelog_url",
+  "claimField": "claim",
+  "cases": [
+    {
+      "id": "ds-1",
+      "openTx": "0x790efb78cb12c7b37cdb8c09a401553f4b77b2cdb6c1219b87125d8a2e9cbd6c",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0x410870dc03603173f71c8a383d52bf70b0029ed6babcf8bea1065026b22760b2",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "status": "SETTLED",
+      "verdict": "SUPPORTED",
+      "rationale": "The official changelog for Python 3.13 includes a dedicated section for \"Removed Modules And APIs\" and details the removal of several legacy standard library modules and APIs following their prior deprecation."
+    },
+    {
+      "id": "ds-2",
+      "openTx": "0xe6ab5cfe5c5bc29b051abdf45e54c0c672852ade9df963ac08e36bfec1855881",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0x0dbedea95ca49ac99a2d6e2b36c2281e094b3a7d8be7864449483ac89e7de921",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "status": "SETTLED",
+      "verdict": "CONTRADICTED",
+      "rationale": "The fetched changelog for Python 3.13 outlines major features, additions, optimizations, and removals, but makes no mention of restoring the Python 2 print statement as the default print syntax."
+    }
+  ]
+}
